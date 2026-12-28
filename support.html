@@ -5,13 +5,17 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>RentalTurn Support</title>
 <meta name="description" content="Help for the RentalTurn iPhone app: getting started, photos, reports, backups and contact.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
 <style>
-  :root { --bg: #f7f7f5; --card: #ffffff; --text: #1d1d1f; --muted: #55595e; --accent: #0f6e5c; --line: #e2e2de; }
-  @media (prefers-color-scheme: dark) { :root { --bg: #151617; --card: #1f2123; --text: #f2f2f0; --muted: #a8adb3; --accent: #5cc4ae; --line: #33363a; } }
+  :root { --bg: #f7f7f5; --card: #ffffff; --text: #1d1d1f; --muted: #55595e; --accent: #006837; --line: #e2e2de; }
+  @media (prefers-color-scheme: dark) { :root { --bg: #151617; --card: #1f2123; --text: #f2f2f0; --muted: #a8adb3; --accent: #5cc894; --line: #33363a; } }
   * { box-sizing: border-box; }
   body { margin: 0; background: var(--bg); color: var(--text); font: 17px/1.55 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
   main { max-width: 720px; margin: 0 auto; padding: 32px 16px 56px; }
   h1 { font-size: 1.9rem; line-height: 1.2; margin: 0 0 6px; }
+  h1 { display: flex; align-items: center; gap: 12px; }
+  h1 img { height: 1.5em; width: auto; flex: none; }
   h2 { font-size: 1.2rem; margin: 28px 0 8px; }
   .muted { color: var(--muted); font-size: 0.95rem; }
   .contact { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 16px 18px; }
@@ -24,7 +28,7 @@
 </head>
 <body>
 <main>
-  <h1>RentalTurn Support</h1>
+  <h1><picture><source srcset="logo-dark.svg" media="(prefers-color-scheme: dark)"><img src="logo.svg" alt="" width="120" height="113"></picture>RentalTurn Support</h1>
   <p class="muted">RentalTurn takes a rental unit from move-out to Rent Ready on your iPhone.</p>
 
   <div class="contact">
@@ -44,11 +48,19 @@
   <h2>Common questions</h2>
   <details>
     <summary>Where is my data stored?</summary>
-    <p>Only on your iPhone, in the app's own storage. RentalTurn has no account and does not connect to the internet. See the <a href="privacy.html">privacy policy</a>.</p>
+    <p>Only on your iPhone, in the app's own storage. RentalTurn has no account and does not connect to the internet. If you delete the app, your turnovers and photos are deleted with it, so back up regularly. See the <a href="privacy.html">privacy policy</a>.</p>
   </details>
   <details>
     <summary>How do I move my turnovers to a new iPhone?</summary>
-    <p>On the old iPhone, open <strong>Data &amp; Backup</strong> from the ⋯ menu on the main screen and tap <strong>Export backup</strong>. Save the file somewhere you can reach from the new iPhone, such as Files or AirDrop. On the new iPhone, tap <strong>Restore from a backup</strong> on the empty main screen (or open Data &amp; Backup from the ⋯ menu), tap <strong>Import backup</strong>, check the preview, and choose to merge or replace.</p>
+    <p>On the old iPhone, open <strong>Data &amp; Backup</strong> from the ⋯ menu on the main screen and tap <strong>Back up</strong>. Save the file somewhere you can reach from the new iPhone, such as Files or AirDrop. On the new iPhone, tap <strong>Restore from a backup</strong> on the empty main screen (or open Data &amp; Backup from the ⋯ menu), tap <strong>Restore</strong>, choose the file and check what is in it. <strong>Add to current data</strong> keeps what is already on the iPhone; <strong>Replace all data</strong> removes it first. Your name and company under Prepared by are not in the backup: fill them in again on the new iPhone.</p>
+  </details>
+  <details>
+    <summary>How large are the photos and backups?</summary>
+    <p>RentalTurn keeps a smaller copy of each photo you add, at most 2048 pixels on its longer side, so that backups stay small. Your originals in Photos are not changed. Data &amp; Backup shows the number of photos and the size of your next backup; one backup can be up to 512 MB, and the app tells you before you get there.</p>
+  </details>
+  <details>
+    <summary>Can I put my name or company on the report?</summary>
+    <p>Yes. On the Report step, tap <strong>Prepared by</strong>. It is optional, and the app remembers it for your next reports.</p>
   </details>
   <details>
     <summary>Why can't I mark a unit Rent Ready?</summary>
@@ -71,7 +83,7 @@
   <p>Turnover reports are your own record of the work. They are not a professional inspection, a safety certification or a legal document.</p>
 
   <h2>Deleting data</h2>
-  <p>Delete a single turnover from its menu. Deleting the app removes all of its data from your iPhone. Export a backup first if you want to keep anything.</p>
+  <p>Delete a single turnover from its menu. Deleting the app removes all of its data from your iPhone. Back up first if you want to keep anything.</p>
 
   <footer>
     <p class="muted">YI FU LEE (Cary Labs) · RentalTurn · <a href="privacy.html">Privacy policy</a></p>
